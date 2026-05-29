@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+outputs/
+!outputs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*/
+*.pt
+*.pth
+*.ckpt
+*.log
